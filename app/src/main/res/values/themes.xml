@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base de la ventana; los colores reales los aplica Compose (Material 3). -->
+    <style name="Theme.RecetaFacil" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <color name="ic_launcher_background">#00696B</color>
+</resources>

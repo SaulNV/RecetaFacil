@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: datos médicos fuera del respaldo automático y de la transferencia entre dispositivos. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="database" path="recetafacil.db" />
+        <exclude domain="file" path="prescriptions/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="database" path="recetafacil.db" />
+        <exclude domain="file" path="prescriptions/" />
+    </device-transfer>
+</data-extraction-rules>

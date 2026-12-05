@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+.kotlin
+
+# Secretos: nunca al repositorio (Unidad IV, checklist 01 / Unidad V)
+keystore.properties
+*.jks
+*.keystore
+*.pepk
+app/google-services.json
+
+# Artefactos de release (se entregan aparte)
+app/release/

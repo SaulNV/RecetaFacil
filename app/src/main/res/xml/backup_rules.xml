@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 y anteriores: la base de datos y las fotos ya están en la nube; no se respaldan dos veces. -->
+<full-backup-content>
+    <exclude domain="database" path="recetafacil.db" />
+    <exclude domain="file" path="prescriptions/" />
+</full-backup-content>
