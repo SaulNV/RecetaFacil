@@ -10,7 +10,7 @@ Equipo: Diego Sánchez Romero, Samanta Rios Solorio, Saúl Núñez Velasco. Prof
 | Capa | Tecnología |
 |---|---|
 | UI | Jetpack Compose + Material 3, Navigation Compose |
-| Arquitectura | MVVM + Repository, inyección manual (`di/AppContainer.kt`) |
+| Arquitectura | MVVM + Repository|
 | Local (SSOT) | Room (recetas, medicamentos, tomas) + DataStore (preferencias) |
 | Nube | Firebase Auth, Cloud Firestore, Cloud Storage |
 | Sincronización | WorkManager (Queue & Sync, restricción de red, reintentos exponenciales) |
