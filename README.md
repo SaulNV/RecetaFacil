@@ -36,33 +36,3 @@ app/src/main/java/mx/ipn/upiicsa/recetafacil/
 └── di/              AppContainer
 firebase/            Reglas de seguridad de Firestore y Storage
 ```
-
-## Puesta en marcha (una sola vez)
-
-1. **Firebase**: en <https://console.firebase.google.com> crea un proyecto, agrega una app Android con el paquete
-   `mx.ipn.upiicsa.recetafacil` y descarga `google-services.json` a la carpeta `app/`.
-   *(Está en `.gitignore`; cada integrante lo descarga de la consola.)*
-2. En la consola activa **Authentication → Correo/contraseña**, **Firestore Database** y **Storage**.
-3. Copia el contenido de `firebase/firestore.rules` y `firebase/storage.rules` en la pestaña **Reglas** de cada servicio y publícalas.
-4. Abre la carpeta del proyecto en Android Studio y deja que sincronice Gradle.
-5. Corre las pruebas: clic derecho en `app/src/test` → *Run tests* (o `./gradlew test`).
-
-## Firma y APK de producción
-
-1. *Build → Generate Signed App Bundle / APK → APK → Create new…* Guarda el `.jks` **fuera del repositorio**.
-2. Crea `keystore.properties` en la raíz del proyecto (también ignorado por Git):
-
-   ```properties
-   storeFile=C:/ruta/segura/recetafacil-upload.jks
-   storePassword=********
-   keyAlias=upload
-   keyPassword=********
-   ```
-
-3. `./gradlew assembleRelease` genera `app/build/outputs/apk/release/app-release.apk` firmado.
-4. Desinstala cualquier versión debug del teléfono antes de instalar el release (condición 3 de la rúbrica).
-
-## Modo demostración
-
-En **Ajustes → Modo demostración** los tiempos se acortan: "Posponer" vuelve a avisar en 1 minuto y una toma sin
-confirmar se marca como no tomada (y avisa al cuidador) a los 2 minutos, en lugar de 10 y 30.
